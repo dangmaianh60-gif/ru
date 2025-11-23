@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Nguyên tố Ruthenium (Ru)</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#0b0f29,#2a1f55,#491d77,#0b8bbd);background-size:300% 300%;animation:gradientMove 12s ease infinite;color:white;padding-bottom:50px;}
+@keyframes gradientMove{0%{background-position:0% 50%;}50%{background-position:100% 50%;}100%{background-position:0% 50%;}}
+h1{text-align:center;margin-top:30px;font-size:40px;text-shadow:0 0 15px #00c3ff;}
+.card{width:90%;max-width:900px;margin:20px auto;padding:20px;border-radius:15px;background:rgba(255,255,255,0.08);box-shadow:0 0 20px rgba(0,255,255,0.2);backdrop-filter:blur(10px);}
+.section-title{font-size:26px;margin-bottom:10px;color:#7ae2ff;text-shadow:0 0 8px cyan;}
+.atom-container{display:flex;justify-content:center;margin-top:20px;}
+.atom{position:relative;width:500px;height:500px;}
+.nucleus{position:absolute;width:140px;height:140px;background:#ff69b4;color:white;border-radius:50%;display:flex;justify-content:center;align-items:center;top:50%;left:50%;transform:translate(-50%,-50%);font-weight:bold;font-size:22px;box-shadow:0 0 25px #ffb6c1;}
+.orbit{position:absolute;border:2px solid rgba(255,255,255,0.3);border-radius:50%;animation:rotate linear infinite;}
+.electron{width:16px;height:16px;background:#00eaff;border-radius:50%;position:absolute;top:-8px;left:50%;transform:translateX(-50%);box-shadow:0 0 10px #00ffff;}
+@keyframes rotate{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
+.orbit.k{width:150px;height:150px;top:175px;left:175px;animation-duration:3s;}
+.orbit.l{width:230px;height:230px;top:135px;left:135px;animation-duration:5s;}
+.orbit.m{width:310px;height:310px;top:95px;left:95px;animation-duration:7s;}
+.orbit.n{width:390px;height:390px;top:55px;left:55px;animation-duration:10s;}
+.orbit.o{width:470px;height:470px;top:15px;left:15px;animation-duration:12s;}
+</style>
+</head>
+<body>
+
+<h1>Nguyên tố Ruthenium (Ru)</h1>
+
+<div class="card">
+<div class="section-title">Thông tin cơ bản</div>
+<p><b>Kí hiệu:</b> Ru</p>
+<p><b>Tên tiếng Việt:</b> Rutheni</p>
+<p><b>Tên tiếng Anh:</b> Ruthenium</p>
+<p><b>Phiên âm:</b> /ruːˈθiːniəm/</p>
+<p><b>Số hiệu nguyên tử:</b> 44</p>
+<p><b>Nguyên tử khối:</b> 101.07</p>
+<p><b>Độ âm điện:</b> 2.2</p>
+<p><b>Nhóm:</b> VIII</p>
+<p><b>Chu kì:</b> 5</p>
+<p><b>Cấu hình electron:</b> [Kr] 4d⁷ 5s¹</p>
+</div>
+
+<div class="card">
+<div class="section-title">Phát âm</div>
+<button onclick="speak('Ruthenium','en-GB')">Anh - UK</button>
+<button onclick="speak('Ruthenium','en-US')">Anh - US</button>
+<button onclick="speak('Rutheni','vi-VN')">Tiếng Việt</button>
+</div>
+
+<script>
+function speak(text,lang){let s=new SpeechSynthesisUtterance(text);s.lang=lang;speechSynthesis.speak(s);}
+</script>
+
+<div class="card">
+<div class="section-title">Mô hình nguyên tử — Electron động</div>
+<div class="atom-container">
+<div class="atom">
+<div class="nucleus">Ru<br>Z=44</div>
+<div class="orbit k"><div class="electron"></div><div class="electron" style="transform:rotate(180deg) translateX(75px);"></div></div>
+<div class="orbit l"><script>let L=document.currentScript.parentNode;for(let i=0;i<8;i++){let e=document.createElement("div");e.className="electron";e.style.transform=`rotate(${i*45}deg) translateX(115px)`;L.appendChild(e);}</script></div>
+<div class="orbit m"><script>let M=document.currentScript.parentNode;for(let i=0;i<18;i++){let e=document.createElement("div");e.className="electron";e.style.transform=`rotate(${i*20}deg) translateX(155px)`;M.appendChild(e);}</script></div>
+<div class="orbit n"><script>let N=document.currentScript.parentNode;for(let i=0;i<7;i++){let e=document.createElement("div");e.className="electron";e.style.transform=`rotate(${i*51.43}deg) translateX(195px)`;N.appendChild(e);}</script></div>
+<div class="orbit o"><script>let O=document.currentScript.parentNode;for(let i=0;i<1;i++){let e=document.createElement("div");e.className="electron";e.style.transform=`rotate(0deg) translateX(235px)`;O.appendChild(e);}</script></div>
+</div>
+</div>
+</div>
+
+<div class="card">
+<div class="section-title">Tính chất vật lí</div>
+<ul>
+<li>Kim loại cứng, màu trắng bạc</li>
+<li>Dẫn điện và nhiệt tốt</li>
+<li>Điểm nóng chảy: 2334°C</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="section-title">Tính chất hoá học</div>
+<ul>
+<li>Số oxi hóa phổ biến: +2, +3, +4, +6, +8</li>
+<li>Hợp chất ổn định: RuO₂, RuCl₃</li>
+<li>Khó tan trong axit loãng</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="section-title">Ứng dụng</div>
+<ul>
+<li>Chế tạo hợp kim chịu nhiệt và điện cực</li>
+<li>Chất xúc tác trong phản ứng hóa học</li>
+<li>Thiết bị điện tử và mạ kim loại quý</li>
+</ul>
+</div>
+
+<div class="card">
+<div class="section-title">Phương trình hoá học</div>
+<ul>
+<li>Ru + O₂ → RuO₂</li>
+<li>2Ru + 3Cl₂ → 2RuCl₃</li>
+<li>Ru + 4F₂ → RuF₈</li>
+</ul>
+</div>
+
+</body>
+</html>
